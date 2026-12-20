@@ -1,0 +1,2 @@
+row_number,sample_id,validation_status,errors
+2,TEST-001,INVALID,Negative value

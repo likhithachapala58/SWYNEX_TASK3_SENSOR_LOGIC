@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records processed,24 valid and 0 invalid,PASS,Normal input test
+T02,Missing or empty input,Empty file detected,ERROR: Input file is empty.,PASS,Empty input test
+T03,Constraint violation,Negative value detected,TEST-001 marked INVALID,PASS,Constraint test
